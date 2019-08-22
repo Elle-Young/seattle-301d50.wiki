@@ -4,6 +4,8 @@ Handwritten note pages:
 
 Important Links:
 
-[Getting Started with Node.js : Heroku](https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
+Getting started with NODE.JS (Heroku)
+[https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up](https://devcenter.heroku.com/articles/getting-started-with-nodejs#set-up)
 
-[Microsoft Teaches Fetch &Pull](https://docs.microsoft.com/en-us/azure/devops/repos/git/pulling?view=azure-devops&tabs=visual-studio)
+Microsoft Teaches Git PULL&FETCH
+[https://docs.microsoft.com/en-us/azure/devops/repos/git/pulling?view=azure-devops&tabs=visual-studio](https://docs.microsoft.com/en-us/azure/devops/repos/git/pulling?view=azure-devops&tabs=visual-studio)
